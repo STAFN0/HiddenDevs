@@ -5,7 +5,7 @@ local Players = game:GetService("Players")
 local PathfindingService = game:GetService("PathfindingService")
 local HttpService = game:GetService("HttpService")
 
-local API_KEY = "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" -- groq api key (should be stored securely in production). this just for preview.
+local API_KEY = HttpService:GetSecret("API_KEY") -- secert api key
 local API_URL = "https://api.groq.com/openai/v1/chat/completions" -- groq api endpoint
 local MODEL = "openai/gpt-oss-120b" -- the api model 
 
